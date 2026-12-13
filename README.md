@@ -133,6 +133,10 @@ cd tu-proyecto/.claude/skills/
 git clone https://github.com/joseconti/declaracion-renta-espana.git declaracion-renta-espana
 ```
 
+### Opción 3: Probar el checklist directamente en el navegador
+
+Si quieres revisar un borrador de 2025 o probar el flujo sin copiar archivos en `.claude/skills/`, puedes [ejecutar el asistente de Declaración de la Renta 2025 en el navegador](https://socialistic.ai/es/skill/declaracion-renta-espana-0db04d?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink) subiendo el PDF del borrador o tus justificantes (el skill es orientativo para el ejercicio 2025, no accede a la AEAT ni rellena Renta WEB).
+
 ---
 
 ## Cómo usar el skill
